@@ -1,0 +1,38 @@
+div{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    padding: 10px;
+    margin: 2px;
+    color: white;
+    font-weight: 600;
+}
+
+button{
+    padding: 10px;
+    margin: 2px;
+    background-color: lightgreen;
+    border: 2px solid gold;
+    font-weight: 600;
+}
+
+*{
+    background-color: #111;
+}
+
+h2{
+    background-color: azure;
+    padding: 10px;
+    border-radius: 5px;
+}
+p{
+    background-color: azure;
+    padding: 10px;
+    border-radius: 5px;
+}
