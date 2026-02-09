@@ -1,0 +1,24 @@
+*{
+  background-color: #333;
+  color: white;
+}
+
+h1{
+  font-size: 70px;
+}
+
+button{
+  padding: 20px;
+  border-radius: 10px;
+  background-color: aquamarine;
+  color: black;
+  font-weight: 600;
+}
+
+div{
+  font-size: 60px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 20px
+}
